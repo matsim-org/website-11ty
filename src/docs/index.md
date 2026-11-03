@@ -75,8 +75,7 @@ These documents ...
 Being an open-source project heavily driven by research organizations world-wide, a lot of publications were written about MATSim. 
 If you are interested in scientific publications about MATSim, the publication lists of the following institutions serve as a good entry point:
 
-- Publications by [VSP TU-Berlin](http://www.vsp.tu-berlin.de/publications/)
-  - in particular the [working paper series](http://www.vsp.tu-berlin.de/publications/vspwp/)
+- Publications by [VSP TU-Berlin](https://vsp.berlin/publications/)
 - Publications at [IVT ETH Zurich](http://www.ivt.ethz.ch/vpl/publikationen/)
   - in particular the [working paper series](http://www.ivt.ethz.ch/institut/vpl/publikationen/papers.html)
 - [Google Scholar search, newest first](https://scholar.google.com/scholar?hl=en&as_sdt=0,5&q=MATSim&scisbd=1)
