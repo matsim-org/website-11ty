@@ -98,6 +98,11 @@ Membership fees are not subject to VAT in Switzerland.
 
 ### General Assemblies
 
+#### General Assembly 2026
+
+The 2026 General Assembly takes place online on Wednesday 16 December 2026, 13:00 to 14:00 Zurich time.
+The agenda is [here](/association/ga-2026/). Members receive the invitation and joining details by email.
+
 #### 1st General Assembly (2023)
 
 The first general assembly of the association took place on September 5th 2023 in Zurich after the MATSim User Meeting.  
